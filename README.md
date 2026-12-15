@@ -4,9 +4,11 @@ This repository contains data and resources for the "Gene Regulation in evo-devo
 
 ## Repository Structure
 
-- **data/**: Contains all the datasets used during the course for RNA-seq and ATAC-seq analysis in the context of evolutionary developmental biology.
 - **course_code/**:R Markdown files (`.rmd`) with the code and analysis workflows used in the course session.
-
+- **pic/**: Contains images used in the markdown files.
+- **2026GRN-Evo-Devo.pdf**: Course introduction and resources. 
+- **data**: All the all the datasets used during the course for RNA-seq and ATAC-seq analysis can be found in the google-drive link inside the PDF.
+- 
 ## Usage
 
 1. Download or clone the repository to access the data and course materials.
